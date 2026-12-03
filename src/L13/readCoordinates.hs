@@ -1,5 +1,10 @@
+{-# LANGUAGE GADTs #-}
+
 import Text.Read (readMaybe)
-import Vector
+
+data Vector where
+  Vector :: Double -> Double -> Vector
+  deriving (Show)
 
 -- ************* AUFGABE 7-1 *************
 -- String mit Zahlen -> Liste von Vektoren, oder eine Fehlermeldung.

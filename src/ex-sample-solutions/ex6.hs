@@ -12,8 +12,7 @@ data Vector where
   -- type class Show: types whose values can be represented as strings
   -- default implementation of Show: convert value to string for printing
   deriving (Show)
-import Sampledata
-import Vector
+
 
 -- ************* EXERCISE 6-1 *************
 
