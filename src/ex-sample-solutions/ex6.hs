@@ -1,5 +1,17 @@
 {-# LANGUAGE GADTs #-}
 
+data Vector where
+
+  -- VALUE CONSTRUCTOR (sometimes called data constructor)
+  -- name of VALUE CONSTRUCTOR: Vector
+  -- arguments of VALUE CONSTRUCTOR: two Doubles representing x- and y-coordinates
+  -- result of VALUE CONSTRUCTOR: Vector
+  Vector :: Double -> Double -> Vector
+
+  -- deriving clause: automatically create instance of Show type class
+  -- type class Show: types whose values can be represented as strings
+  -- default implementation of Show: convert value to string for printing
+  deriving (Show)
 import Sampledata
 import Vector
 
