@@ -23,7 +23,7 @@ data Vector where
 -- read numbers from a string and build vectors
 readCoordinates :: String -> Either String [Vector] 
 readCoordinates string
--- check if all numbers are valid doubles by folding the list of Maybe values and checking if all values are Just
+  -- check if all numbers are Just x
   -- if all numbers are valid doubles, build vectors
   -- using list comprehension to extract the numbers from the Maybe values
   | all isJust values = buildVectors [x | Just x <- values]
